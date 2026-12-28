@@ -18,14 +18,50 @@
 </header>
 <main>
 <section class="container">
-<p class="subtitle">Pursuing <span class="highlight">B.S. Computer Science</span> at FIU</p>
-<h2>I'm Alejandro Perez Domenech, a computer science student at Florida International University. I enjoy building projects in web development and data management systems with knowledge in Java, Python, and Godot.</h2>
+<p class="subtitle">Pursuing <span class="highlight">M.S. Computer Science</span> at FIU</p>
+<h2>I'm Alejandro Perez Domenech, a computer science master's student at Florida International University, where I also earned my B.S. I enjoy building projects in web development and data management systems with knowledge in Java, Python, and Godot.</h2>
 <h3>About</h3>
-<p class="about-text subtitle">I'm a computer science student who enjoys building things end-to-end, from backend systems and data pipelines to the frontend experiences that bring them to life. I've explored this through projects spanning web development, API integrations, and game engines like Godot, and I have a growing interest in how data and systems design shape the way people interact with software. I'm always looking for opportunities to deepen my technical skills and take on new engineering challenges.</p>
+<p class="about-text subtitle">I'm a computer science student who enjoys building things end-to-end, from backend systems and data pipelines to the frontend experiences that bring them to life. I've explored this through projects spanning natural language processing, web development, API integrations, emulation, and game engines like Godot, and I have a growing interest in how data and systems design shape the way people interact with software. I'm always looking for opportunities to deepen my technical skills and take on new engineering challenges.</p>
 <h4>Projects</h4>
 <div class="projects-grid">
   <div class="project-card">
+    <div class="card-title">MyVIRS - Team Capstone Project (Team Leader)</div>
+    <div class="card-date">September – December 2026</div>
+    <div class="card-award">First Place, Best Team Award – FIU Fall 2026 Capstone Showcase</div>
+    <ul class="card-desc-list">
+      <li>Led a 5-person Scrum team building an NLP pipeline that ranks the vocabulary a learner needs first in a textbook passage; ranked first among all Fall 2026 FIU capstone teams.</li>
+      <li>Built the end-to-end pipeline (PDF extraction, spaCy word families, TextRank) and a pre-registered evaluation; our subject-aware ranking beat the frequency baseline on two unseen textbooks (MAP 0.395 vs 0.234 on Earth Science, 0.298 vs 0.189 on Probability &amp; Statistics).</li>
+    </ul>
+    <div class="card-tags">
+      <span class="tag">Python</span>
+      <span class="tag">spaCy</span>
+      <span class="tag">NumPy</span>
+      <span class="tag">SciPy</span>
+      <span class="tag">pytest</span>
+    </div>
+    <div class="card-links">
+      <a href="https://github.com/AlePerez09/capstone2myvirs" class="card-link">Link →</a>
+      <a href="assets/capstone-award-certificate.pdf" class="card-link">Certificate →</a>
+    </div>
+  </div>
+  <div class="project-card">
+    <div class="card-title">NES Emulator</div>
+    <div class="card-date">September – December 2026</div>
+    <ul class="card-desc-list">
+      <li>Built a Nintendo Entertainment System emulator in C++17 with cycle-counted CPU emulation, dot-by-dot graphics rendering, all five audio channels, and five cartridge types, plus controller support, save states, and a built-in debugger.</li>
+      <li>Verified accuracy against hardware test ROMs, matching all 8,991 lines of the nestest CPU log, with 67 automated tests running on Windows and Linux through GitHub Actions on every push.</li>
+    </ul>
+    <div class="card-tags">
+      <span class="tag">C++</span>
+      <span class="tag">SDL2</span>
+      <span class="tag">CMake</span>
+      <span class="tag">GitHub Actions</span>
+    </div>
+    <a href="https://github.com/AlePerez09/nes-emu" class="card-link">Link →</a>
+  </div>
+  <div class="project-card">
     <div class="card-title">Steam Analytics</div>
+    <div class="card-date">July – August 2026</div>
     <ul class="card-desc-list">
       <li>Built a Python program that interfaces with Steam's API to retrieve and display user-specific statistics such as recently played games, online status, and account value.</li>
       <li>Resolved several undocumented Steam Web API quirks, including handling the deprecated GetAppList endpoint, detecting free-to-play titles, and correctly filtering delisted games from playtime/spend calculations.</li>

@@ -116,6 +116,12 @@ h4 {
     color: rgba(255, 255, 255, 0.5);
     margin-bottom: 0.75rem;
 }
+.card-award {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: chartreuse;
+    margin-bottom: 0.75rem;
+}
 .card-desc-list {
     font-size: 0.95rem;
     color: rgba(255, 255, 255, 0.75);
@@ -197,6 +203,11 @@ h4 {
     font-weight: bold;
     color: white;
     text-decoration: none;
+}
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
 }
 .card-link:hover {
     color: gray;

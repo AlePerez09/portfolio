@@ -8,116 +8,151 @@
 </head>
 <body>
 <header>
-<nav>
+<nav class="container">
   <ul class="nav-list">
     <li><a href="index.html">Home</a></li>
-    <li><a href="projects.html">Projects</a></li>
+    <li><a href="projects.html" aria-current="page">Projects</a></li>
     <li><a href="tools.html">Tools</a></li>
   </ul>
 </nav>
 </header>
-<main>
-<section class="container">
-<p class="subtitle">A closer look at <span class="highlight">what I've built</span></p>
-<h2>Projects</h2>
-
-<div class="projects-grid">
-  <div class="project-card">
-    <div class="card-title">MyVIRS - Team Capstone Project (Team Leader)</div>
-    <div class="card-date">September – December 2026</div>
-    <div class="card-award">First Place, Best Team Award – FIU Fall 2026 Capstone Showcase</div>
+<main class="container">
+<div class="page-title">
+  <h1>Projects</h1>
+  <p>A closer look at what I've built</p>
+</div>
+<section class="section">
+<article class="feature">
+  <div>
+    <h3>MyVIRS - Team Capstone Project (Team Leader)</h3>
+    <p class="card-date">September – December 2026</p>
+    <p class="card-award">First Place, Best Team Award – FIU Fall 2026 Capstone Showcase</p>
     <ul class="card-desc-list">
       <li>Led a 5-person Scrum team building an NLP pipeline that ranks the vocabulary a learner needs first in a textbook passage; ranked first among all Fall 2026 FIU capstone teams.</li>
       <li>Built the end-to-end pipeline (PDF extraction, spaCy word families, TextRank) and a pre-registered evaluation; our subject-aware ranking beat the frequency baseline on two unseen textbooks (MAP 0.395 vs 0.234 on Earth Science, 0.298 vs 0.189 on Probability &amp; Statistics).</li>
     </ul>
     <div class="card-tags">
-      <span class="tag">Python</span>
-      <span class="tag">spaCy</span>
-      <span class="tag">NumPy</span>
-      <span class="tag">SciPy</span>
-      <span class="tag">pytest</span>
+      <span>Python</span>
+      <span>spaCy</span>
+      <span>NumPy</span>
+      <span>SciPy</span>
+      <span>pytest</span>
     </div>
     <div class="card-links">
-      <a href="https://github.com/AlePerez09/capstone2myvirs" class="card-link">Link →</a>
-      <a href="assets/capstone-award-certificate.pdf" class="card-link">Certificate →</a>
+      <a href="https://github.com/AlePerez09/capstone2myvirs">GitHub →</a>
+      <a href="assets/capstone-award-certificate.pdf">Certificate →</a>
     </div>
   </div>
-  <div class="project-card">
-    <div class="card-title">NES Emulator</div>
-    <div class="card-date">September – December 2026</div>
+  <figure>
+    <p class="chart-title">Our ranking beat the baseline on both unseen textbooks</p>
+    <div class="chart-group">
+      <p>Earth Science</p>
+      <div class="bar ours"><span>Our ranking</span><i style="width: 98.8%"></i><span>0.395</span></div>
+      <div class="bar"><span>Frequency only</span><i style="width: 58.5%"></i><span>0.234</span></div>
+    </div>
+    <div class="chart-group">
+      <p>Probability &amp; Statistics</p>
+      <div class="bar ours"><span>Our ranking</span><i style="width: 74.5%"></i><span>0.298</span></div>
+      <div class="bar"><span>Frequency only</span><i style="width: 47.2%"></i><span>0.189</span></div>
+    </div>
+    <figcaption>Mean average precision (MAP). Higher is better.</figcaption>
+  </figure>
+</article>
+<article class="feature">
+  <div>
+    <h3>NES Emulator</h3>
+    <p class="card-date">September – December 2026</p>
     <ul class="card-desc-list">
       <li>Built a Nintendo Entertainment System emulator in C++17 with cycle-counted CPU emulation, dot-by-dot graphics rendering, all five audio channels, and five cartridge types, plus controller support, save states, and a built-in debugger.</li>
       <li>Verified accuracy against hardware test ROMs, matching all 8,991 lines of the nestest CPU log, with 67 automated tests running on Windows and Linux through GitHub Actions on every push.</li>
     </ul>
     <div class="card-tags">
-      <span class="tag">C++</span>
-      <span class="tag">SDL2</span>
-      <span class="tag">CMake</span>
-      <span class="tag">GitHub Actions</span>
+      <span>C++</span>
+      <span>SDL2</span>
+      <span>CMake</span>
+      <span>GitHub Actions</span>
     </div>
-    <a href="https://github.com/AlePerez09/nes-emu" class="card-link">Link →</a>
+    <div class="card-links">
+      <a href="https://github.com/AlePerez09/nes-emu">GitHub →</a>
+    </div>
   </div>
-  <div class="project-card">
-    <div class="card-title">Steam Analytics</div>
-    <div class="card-date">July – August 2026</div>
+  <figure>
+    <picture>
+      <source srcset="assets/nes-gameplay-still.png" media="(prefers-reduced-motion: reduce)" />
+      <img class="screen" src="assets/nes-gameplay.gif" width="512" height="480" alt="Blade Buster, a homebrew space shooter, running in the emulator" />
+    </picture>
+    <figcaption>Blade Buster, a homebrew game, running in the emulator. Artwork belongs to its creators.</figcaption>
+  </figure>
+</article>
+<div class="projects-grid">
+  <article class="project-card">
+    <h3>Steam Analytics</h3>
+    <p class="card-date">July – August 2026</p>
     <ul class="card-desc-list">
       <li>Built a Python program that interfaces with Steam's API to retrieve and display user-specific statistics such as recently played games, online status, and account value.</li>
       <li>Resolved several undocumented Steam Web API quirks, including handling the deprecated GetAppList endpoint, detecting free-to-play titles, and correctly filtering delisted games from playtime/spend calculations.</li>
     </ul>
     <div class="card-tags">
-      <span class="tag">Python</span>
-      <span class="tag">Flask</span>
-      <span class="tag">JSON</span>
+      <span>Python</span>
+      <span>Flask</span>
+      <span>JSON</span>
     </div>
-    <a href="https://github.com/AlePerez09/steam-analytical-info" class="card-link">Link →</a>
-  </div>
-  <div class="project-card">
-    <div class="card-title">UE4SS Reverse-Engineering & Modding</div>
-    <div class="card-date">June 2026</div>
+    <div class="card-links">
+      <a href="https://github.com/AlePerez09/steam-analytical-info">GitHub →</a>
+    </div>
+  </article>
+  <article class="project-card">
+    <h3>UE4SS Reverse-Engineering &amp; Modding</h3>
+    <p class="card-date">June 2026</p>
     <ul class="card-desc-list">
       <li>Reverse-engineered a stripped Unreal Engine 5.7 game binary in Ghidra to recover a core engine function signature (StaticConstructObject_Internal) that the modding framework UE4SS could not locate on the unsupported engine version.</li>
       <li>Authored a wildcarded byte-pattern (AOB) signature to resolve the function at runtime, bringing the framework online, then built a Lua gameplay mod against a custom character-movement component. Published to GitHub.</li>
     </ul>
     <div class="card-tags">
-      <span class="tag">Ghidra</span>
-      <span class="tag">Lua</span>
-      <span class="tag">Reverse Engineering</span>
+      <span>Ghidra</span>
+      <span>Lua</span>
+      <span>Reverse Engineering</span>
     </div>
-    <a href="https://github.com/AlePerez09/Backrooms-UE4SS-Noclip-Mod" class="card-link">Link →</a>
-  </div>
-  <div class="project-card">
-    <div class="card-title">CloudCast - Team Capstone Project</div>
-    <div class="card-date">May – July 2026</div>
+    <div class="card-links">
+      <a href="https://github.com/AlePerez09/Backrooms-UE4SS-Noclip-Mod">GitHub →</a>
+    </div>
+  </article>
+  <article class="project-card">
+    <h3>CloudCast - Team Capstone Project</h3>
+    <p class="card-date">May – July 2026</p>
     <ul class="card-desc-list">
       <li>Built a full-stack weather web application with a Spring Boot backend and vanilla JavaScript frontend, integrating the OpenWeatherMap API for current conditions, 5-day forecasts, geolocation, and severe weather alerts.</li>
       <li>Implemented 3 of the team's 5 development sprints, including Maven build configuration and API integration, while collaborating with two teammates under faculty supervision.</li>
     </ul>
     <div class="card-tags">
-      <span class="tag">Java</span>
-      <span class="tag">Spring Boot</span>
-      <span class="tag">JavaScript</span>
+      <span>Java</span>
+      <span>Spring Boot</span>
+      <span>JavaScript</span>
     </div>
-    <a href="https://github.com/IShar2005/CIS3950-CloudCast" class="card-link">Link →</a>
-  </div>
-  <div class="project-card">
-    <div class="card-title">Multi-Agent Disaster Response Simulation</div>
-    <div class="card-date">March – April 2025</div>
+    <div class="card-links">
+      <a href="https://github.com/IShar2005/CIS3950-CloudCast">GitHub →</a>
+    </div>
+  </article>
+  <article class="project-card">
+    <h3>Multi-Agent Disaster Response Simulation</h3>
+    <p class="card-date">March – April 2025</p>
     <ul class="card-desc-list">
       <li>Contributed to a team building the frontend for a grid-based disaster-response simulation in Python.</li>
       <li>Implemented the grid-based visualization layer to render agent states and simulation progress in real time, working alongside the backend team responsible for the underlying decision logic.</li>
     </ul>
     <div class="card-tags">
-      <span class="tag">Python</span>
-      <span class="tag">Multi-Agent Systems</span>
+      <span>Python</span>
+      <span>Multi-Agent Systems</span>
     </div>
-    <a href="https://github.com/305will/MultiAgentDisasterSim" class="card-link">Link →</a>
-  </div>
+    <div class="card-links">
+      <a href="https://github.com/305will/MultiAgentDisasterSim">GitHub →</a>
+    </div>
+  </article>
 </div>
-
 </section>
 </main>
 <footer>
-<div class="footer-container">
+<div class="container">
   <div class="footer-top">
     <a href="mailto:alesteam12@gmail.com" class="footer-cta">Inquiries<span class="arrow">→</span></a>
     <a href="mailto:alesteam12@gmail.com" class="footer-email">alesteam12@gmail.com</a>
@@ -131,6 +166,5 @@
   </div>
 </div>
 </footer>
-
 </body>
 </html>
